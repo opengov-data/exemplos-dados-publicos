@@ -1,25 +1,27 @@
-# Dados públicos do Brasil e dos EUA: exemplos prontos
+**English** | [Português (Brasil)](README.pt-BR.md)
 
-Exemplos mantidos pela OpenGov Data.
+# Public data from Brazil and the US: ready-to-use examples
 
-## 1. Licitações abertas do PNCP, grátis e sem chave
+Examples maintained by OpenGov Data.
 
-`licitacoes_abertas.py` lê a API pública do PNCP, filtra por palavra e grava um CSV que abre no Excel. Só precisa de Python 3.
+## 1. Open tenders from PNCP, free and without an API key
+
+`licitacoes_abertas.py` reads Brazil's public PNCP API, filters by keyword and saves an Excel-compatible CSV. Only Python 3 is required.
 
 ```bash
 python licitacoes_abertas.py --uf RN --palavras software,internet --dias 30 --paginas 10
 ```
 
-Cuidados que o script já toma: filtra a palavra no seu computador, ignora acentos, tenta de novo quando a API falha e avisa quando sobraram páginas sem ler.
+The script filters keywords locally, ignores accents, retries failed API requests and warns when pages remain unread. Its command-line flags and output remain in Portuguese.
 
-## 2. Sem instalar nada
+## 2. No local installation
 
-A OpenGov Data mantém robôs na Apify. Consulte os preços e limites de cada robô antes de executar; o script Python acima consulta o PNCP diretamente, sem conta ou chave.
+OpenGov Data maintains Actors on Apify. Check each Actor's pricing and limits before running it; the Python script above queries PNCP directly without an account or API key.
 
-| Dado | Robô |
+| Data | Actor |
 |---|---|
-| Licitações, vencedores e preços (PNCP) | [brazil-pncp-tenders](https://apify.com/opengov-data/brazil-pncp-tenders) |
-| Empresas por CNAE e cidade (CNPJ) | [brazil-cnpj-leads](https://apify.com/opengov-data/brazil-cnpj-leads) |
+| Brazilian tenders, winners and prices (PNCP) | [brazil-pncp-tenders](https://apify.com/opengov-data/brazil-pncp-tenders) |
+| Brazilian companies by CNAE and city (CNPJ) | [brazil-cnpj-leads](https://apify.com/opengov-data/brazil-cnpj-leads) |
 | US federal contracts (SAM.gov) | [us-sam-gov-opportunities](https://apify.com/opengov-data/us-sam-gov-opportunities) |
 
 ```bash
@@ -28,4 +30,4 @@ curl -X POST "https://api.apify.com/v2/acts/opengov-data~brazil-pncp-tenders/run
   -d '{"mode":"open","keywords":["software"],"states":["RN"],"maxResults":10}'
 ```
 
-Projeto independente, sem vínculo com o governo. Se você só precisa de um estado de vez em quando, o script grátis basta.
+Independent project, not affiliated with any government. If you only need occasional queries for one Brazilian state, the free script is enough.
