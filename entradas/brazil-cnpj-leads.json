@@ -1,0 +1,8 @@
+{
+  "cnaes": ["4711302"],
+  "cities": ["Natal/RN"],
+  "legalNatureCodes": ["2054", "2062"],
+  "mainCnaeOnly": true,
+  "headquartersOnly": true,
+  "maxResults": 10
+}

@@ -1,0 +1,6 @@
+{
+  "taxonomies": ["General Acute Care Hospital"],
+  "states": ["VT"],
+  "providerType": "ORGANIZATION",
+  "maxResults": 5
+}

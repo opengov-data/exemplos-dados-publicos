@@ -1,0 +1,5 @@
+{
+  "companies": ["greenhouse:gitlab", "https://jobs.lever.co/palantir"],
+  "maxJobsPerCompany": 3,
+  "maxResults": 6
+}
