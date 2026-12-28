@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.opengov-data/public-data",
+  "title": "OpenGov Data: tenders, companies, providers and jobs",
+  "description": "Brazil tenders and companies, SAM.gov, US NPI and job boards. Paid Actors via Apify's MCP server.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/opengov-data/exemplos-dados-publicos",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=opengov-data/brazil-pncp-tenders,opengov-data/brazil-cnpj-leads,opengov-data/us-sam-gov-opportunities,opengov-data/us-npi-providers,opengov-data/ats-job-boards"
+    }
+  ]
+}
